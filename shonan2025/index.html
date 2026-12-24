@@ -9,7 +9,7 @@
      ここに大会名を直接書かないこと。書くと、ほかの大会の読み込み中にその名前が出る。 -->
 <title>湘南の海岸マラソン 2025 再現シミュレーション</title>
 <style>html,body{color:#eef3fa;background:#0d1520;height:100%;margin:0;font-family:Noto Sans JP,Hiragino Sans,Yu Gothic,sans-serif;overflow:hidden}#c{width:100%;height:100%;display:block;position:fixed;inset:0}#labels{pointer-events:none;position:fixed;inset:0;overflow:hidden}.lbl{color:#1d2b3a;white-space:nowrap;background:#ffffffc7;border-radius:4px;padding:1px 6px;font-size:12px;position:absolute;top:0;left:0;box-shadow:0 1px 3px #00000040}.lbl.c422{color:#fff;background:#283c5ad9}.lbl.c412{color:#fff;background:#006e50d9}.lbl.c352{font-size:15px;font-weight:700}.panel{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:#0e1622d1;border:1px solid #ffffff14;border-radius:12px;padding:10px 12px;position:fixed;box-shadow:0 6px 24px #0000004d}#top{width:330px;top:12px;left:12px}#top h1{letter-spacing:.02em;margin:0 0 2px;font-size:14px;font-weight:700}#top .sub{color:#9fb3c8;font-size:11px}#home{color:#8fc1ff;margin-bottom:3px;font-size:11px;text-decoration:none;display:inline-block}#home:hover{text-decoration:underline}#countdown{color:#fff;text-shadow:0 3px 14px #0009;pointer-events:none;z-index:5;font-variant-numeric:tabular-nums;font-size:96px;font-weight:800;display:none;position:fixed;top:22%;left:50%;transform:translate(-50%)}#clock{font-variant-numeric:tabular-nums;margin-top:6px;font-size:40px;font-weight:700;line-height:1.1}#since{color:#9fb3c8;font-size:12px}.grid{grid-template-columns:auto 1fr 1fr 1fr 1fr;align-items:baseline;gap:2px 8px;margin-top:8px;font-size:12px;display:grid}.grid .h{color:#8da2b8;font-size:11px}.grid b{font-variant-numeric:tabular-nums;font-size:15px}.kv{color:#cfdbe8;margin-top:6px;font-size:12px}.kv span{color:#fff;font-weight:700}#gate{color:#ffd28a;margin-top:4px;font-size:12px}#bottom{flex-wrap:wrap;align-items:center;gap:12px;display:flex;bottom:12px;left:12px;right:12px}#bottom input[type=range]{accent-color:#4aa3ff;flex:1;min-width:200px}button{color:#e8f0fa;cursor:pointer;background:#22324a;border:1px solid #34496a;border-radius:8px;padding:5px 9px;font-family:inherit;font-size:12px}button:hover{background:#2d4364}button.on{background:#3b82f6;border-color:#5b9bff}#play{width:40px;font-size:16px}#right{width:300px;top:12px;right:12px}#right .t{color:#9fb3c8;margin:6px 0 3px;font-size:11px}#right canvas{border-radius:6px;width:100%;height:70px;display:block}.views{flex-wrap:wrap;gap:4px;margin-top:4px;display:flex}#who{background:#3b82f62e;border-radius:8px;margin-top:8px;padding:6px 8px;font-size:12px;line-height:1.5;display:none}#target{color:#fff;background:#0f1a28;border:1px solid #34496a;border-radius:6px;width:64px;padding:4px 6px;font-family:inherit}#aboutPanel{z-index:5;width:min(560px,100% - 48px);max-height:70vh;font-size:13px;line-height:1.6;display:none;top:12px;right:12px;overflow:auto}#aboutPanel.show{display:block}#aboutPanel ul{margin:4px 0 10px;padding-left:1.2em}.legend{color:#9fb3c8;align-items:center;gap:6px;margin-top:4px;font-size:11px;display:flex}.legend i{background:linear-gradient(90deg,#ffe63c,#ff9a3c,#ff1e5a,#b41eb4);border-radius:4px;width:70px;height:8px;display:inline-block}@media (max-width:760px){#right{display:none}#top{width:calc(100% - 48px)}#clock{font-size:30px}}#right .me input,#right .me select{width:7.2em}#right .me input.wide{width:100%}.note{opacity:.7;margin-top:3px;font-size:11px}#fp{min-width:300px;display:none;position:absolute;top:12px;left:12px}#fp.show{display:block}#fpText{font-size:14px;line-height:1.55}#fpText b.big{font-size:26px}body.fpmode #top{display:none}#tvbar{color:#fff;background:#0a1e3ccc;border-left:6px solid #e8343a;border-radius:4px;padding:10px 18px 10px 22px;font-size:15px;line-height:1.6;display:none;position:fixed;bottom:96px;left:40px}#tvbar .live{background:#e8343a;border-radius:3px;margin-right:10px;padding:1px 7px;font-size:12px}body.tvmode #tvbar{display:block}body.tvmode #top{display:none}body.clean .panel,body.clean #labels{display:none!important}body.clean #tvbar{display:block;bottom:40px}button.on{color:#fff;background:#e8343a!important}#menuBtn{z-index:6;padding:6px 12px;font-size:18px;display:none;position:fixed;top:12px;right:12px}#notice{z-index:10;width:min(520px,100% - 48px);font-size:13px;line-height:1.7;display:none;top:50%;left:50%;transform:translate(-50%,-50%)}#notice.show{display:block}#notice h2{margin:0 0 6px;font-size:16px}#quality{color:#fff;background:#0f1a28;border:1px solid #34496a;border-radius:6px;padding:4px;font-family:inherit}body.export #notice,body.export #menuBtn{display:none!important}#loading{z-index:20;text-align:center;background:#0d1520;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:24px;transition:opacity .4s;display:flex;position:fixed;inset:0}#loading.done{opacity:0;pointer-events:none}#loading .lt{letter-spacing:.02em;font-size:19px;font-weight:700}#loading .ls{color:#9fb3c8;max-width:420px;font-size:12px;line-height:1.7}#loading .spin{border:4px solid #ffffff26;border-top-color:#4aa3ff;border-radius:50%;width:42px;height:42px;animation:.9s linear infinite lspin}@keyframes lspin{to{transform:rotate(360deg)}}#loadBarWrap{background:#ffffff24;border-radius:4px;width:min(360px,82vw);height:8px;overflow:hidden}#loadBar{background:#4aa3ff;border-radius:4px;width:0%;height:100%;transition:width .25s}#loadStage{color:#cfe0f2;font-variant-numeric:tabular-nums;font-size:12px}#buildPill{left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 86px);z-index:15;color:#eef3fa;white-space:nowrap;font-variant-numeric:tabular-nums;background:#0e1622db;border:1px solid #ffffff1f;border-radius:999px;align-items:center;gap:10px;padding:7px 14px;font-size:12px;display:none;position:fixed;transform:translate(-50%);box-shadow:0 6px 24px #0000004d}#buildPill .bar{background:#ffffff29;border-radius:3px;width:110px;height:6px;overflow:hidden}#buildPill .bar i{background:#4aa3ff;width:0%;height:100%;transition:width .25s;display:block}body.clean #buildPill{display:none!important}@media (max-width:760px){#menuBtn{display:block}body.menu #right{z-index:5;width:auto;max-height:calc(100% - 175px);display:block;top:58px;left:12px;right:12px;overflow:auto}#top .grid,#top #gate,#top .sub{display:none}#top{width:calc(100% - 100px);padding:8px 10px}#bottom{gap:6px}#bottom button{padding:5px 7px}#tvbar{font-size:12px;bottom:120px;left:12px;right:12px}}#scenes{box-sizing:border-box;z-index:7;width:min(560px,100% - 24px);max-height:calc(100dvh - 200px);padding:12px;bottom:82px;left:50%;overflow:auto;transform:translate(-50%)}#scenes.hide{display:none}#scenes .st{margin:0 28px 8px 2px;font-size:13px;font-weight:700}#scenes .sg{grid-template-columns:1fr 1fr;gap:8px;display:grid}#scenes .sg button{border-radius:10px;min-height:52px;padding:8px 6px;font-size:15px;font-weight:700}#scenes .sg button small{color:#9fb3c8;margin-top:2px;font-size:11px;font-weight:400;display:block}#sceneClose{width:32px;height:32px;padding:0;position:absolute;top:8px;right:8px}body.fpmode #scenes,body.tvmode #scenes,body.clean #scenes{display:none!important}#right .me .netRow{gap:6px;width:100%;display:flex}#right .me #meNet{flex:1;width:auto;padding:9px 10px;font-size:17px}#right .me #meGo{padding:9px 12px;font-size:14px;font-weight:700}#right .me details{width:100%;margin-top:6px}#right .me summary{color:#9fb3c8;cursor:pointer;padding:6px 2px;font-size:12px}#right .me details .views{margin-top:2px}#fp{max-width:calc(100% - 24px)}#fp .views button{min-height:40px}#cardBtn{background:#b7791f;border-color:#d9a441;font-weight:700;display:none}#cardBtn.show{display:inline-block}#cardPanel{z-index:12;text-align:center;width:min(420px,100% - 24px);max-height:calc(100% - 24px);display:none;top:50%;left:50%;overflow:auto;transform:translate(-50%,-50%)}#cardPanel.show{display:block}#cardPanel img{border-radius:8px;width:100%;display:block}#cardPanel .views{justify-content:center;margin-top:10px}#cardPanel .views button{min-height:44px;padding:8px 16px;font-size:14px}@media (max-width:760px){#scenes{bottom:calc(env(safe-area-inset-bottom,0px) + 118px);padding:10px}#scenes .sg{gap:6px}#scenes .sg button{min-height:48px;font-size:14px}#bottom{left:8px;right:8px;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);padding:8px}#bottom button{min-width:44px;min-height:40px}#bottom input[type=range]{flex-basis:100%;order:10;min-width:0;height:32px}#fp{box-sizing:border-box;width:calc(100% - 16px);min-width:0;top:8px;left:8px}}</style>
-  <script type="module" crossorigin src="./assets/index-C9IXvaSc.js"></script>
+  <script type="module" crossorigin src="./assets/index-DG6pbgLu.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/vendor-DqWQ9rpa.js">
   <link rel="modulepreload" crossorigin href="./assets/data-map-a-D0u5L9Lf.js">
   <link rel="modulepreload" crossorigin href="./assets/data-map-b-CfVCB_Ek.js">
@@ -19,7 +19,7 @@
 <div id="loading">
   <div class="spin"></div>
   <div class="lt">湘南の海岸マラソン 2025 再現シミュレーション</div>
-  <div class="ls" id="loadingMsg">読み込み中…<br>地図・公式記録・街並みを組み立てています。初回は少し時間がかかります。</div>
+  <div class="ls" id="loadingMsg" data-i18n-html="loading.msg">読み込み中…<br>地図・公式記録・街並みを組み立てています。初回は少し時間がかかります。</div>
   <div id="loadBarWrap"><div id="loadBar"></div></div>
   <div id="loadStage"></div>
 </div>
@@ -33,84 +33,84 @@
   // 自己消去してキャッシュを消す。ここでは新規登録しない）
 </script>
 <canvas id="c"></canvas>
-<div id="buildPill"><span id="buildPillText">街並みを組み立てています…</span><span class="bar"><i id="buildPillBar"></i></span></div>
+<div id="buildPill"><span id="buildPillText" data-i18n="building">街並みを組み立てています…</span><span class="bar"><i id="buildPillBar"></i></span></div>
 <div id="labels"></div>
 <button id="menuBtn">☰</button>
 <div id="notice" class="panel">
-  <h2>ご覧になる前に</h2>
-  <div id="noticeText">これは公開されている公式記録と地図をもとに作った<b>非公式の再現シミュレーション</b>です。大会の主催者・関係者とは関係ありません。
+  <h2 data-i18n="notice.title">ご覧になる前に</h2>
+  <div id="noticeText" data-i18n-html="notice.body">これは公開されている公式記録と地図をもとに作った<b>非公式の再現シミュレーション</b>です。大会の主催者・関係者とは関係ありません。
   一人ひとりの位置・動き・服装、スタートの並び方、建物の形などには<b>推定</b>が多く含まれ、実際とは違います。個人の氏名・ゼッケンは使っていません。<br>
   <span lang="en">This is an <b>unofficial re-creation</b> built from published official records and maps. It is not affiliated with the race organisers, and much of it is estimated. No runner names or bib numbers are used. (UI in Japanese.)</span></div>
-  <div style="text-align:right;margin-top:10px"><button id="noticeOk">わかりました</button></div>
+  <div style="text-align:right;margin-top:10px"><button id="noticeOk" data-i18n="notice.ok">わかりました</button></div>
 </div>
 <div id="countdown"></div>
 <div id="scenes" class="panel hide">
-  <div class="st">どこから見ますか？</div>
+  <div class="st" data-i18n="scenes.title">どこから見ますか？</div>
   <button id="sceneClose" aria-label="閉じる">×</button>
   <div class="sg">
-    <button data-scene="gun">🔫 号砲の瞬間<small>スタートの歓声</small></button>
-    <button data-scene="leader">🏃 先頭集団<small>中継バイクの目線</small></button>
-    <button data-scene="finish">🏁 ゴール前の歓声<small>フィニッシュ正面</small></button>
-    <button data-scene="me">⌚ 自分の記録で走る<small>タイムを入れるだけ</small></button>
+    <button data-scene="gun"><span data-i18n="scenes.gun">🔫 号砲の瞬間</span><small><span data-i18n="scenes.gunSub">スタートの歓声</span></small></button>
+    <button data-scene="leader"><span data-i18n="scenes.leader">🏃 先頭集団</span><small><span data-i18n="scenes.leaderSub">中継バイクの目線</span></small></button>
+    <button data-scene="finish"><span data-i18n="scenes.finish">🏁 ゴール前の歓声</span><small><span data-i18n="scenes.finishSub">フィニッシュ正面</span></small></button>
+    <button data-scene="me"><span data-i18n="scenes.me">⌚ 自分の記録で走る</span><small><span data-i18n="scenes.meSub">タイムを入れるだけ</span></small></button>
   </div>
 </div>
 <div id="cardPanel" class="panel">
   <img id="cardImg" alt="完走カード">
-  <div class="views"><button id="cardShare">共有する</button><button id="cardSave">画像を保存</button><button id="cardClose">閉じる</button></div>
-  <div class="note">記録はこの端末の中だけで作っています（送信しません）。</div>
+  <div class="views"><button id="cardShare" data-i18n="card.share">共有する</button><button id="cardSave" data-i18n="card.save">画像を保存</button><button id="cardClose" data-i18n="card.close">閉じる</button></div>
+  <div class="note" data-i18n="card.note">記録はこの端末の中だけで作っています（送信しません）。</div>
 </div>
 <div id="top" class="panel">
-  <a id="home" href="../index.html">← 大会を選ぶ</a>
+  <a id="home" href="../index.html" data-i18n="top.home">← 大会を選ぶ</a>
   <h1>湘南の海岸マラソン 2025 再現シミュレーション</h1>
   <div class="sub">2025年12月7日（日）大磯〜江の島〜二宮　公式記録16,142人分から再現・非公式</div>
   <div id="clock">8:50:00</div>
   <div id="since"></div>
   <div class="grid">
-    <div></div><div class="h">待機</div><div class="h">走行中</div><div class="h">完走</div><div class="h">リタイア</div>
-    <div class="h">フル</div><b id="nWait">0</b><b id="nRun">0</b><b id="nFin">0</b><b id="nDnf">0</b>
+    <div></div><div class="h" data-i18n="grid.wait">待機</div><div class="h" data-i18n="grid.run">走行中</div><div class="h" data-i18n="grid.fin">完走</div><div class="h" data-i18n="grid.dnf">リタイア</div>
+    <div class="h" data-i18n="grid.full">フル</div><b id="nWait">0</b><b id="nRun">0</b><b id="nFin">0</b><b id="nDnf">0</b>
     <div class="h">10km</div><b id="nWait10">0</b><b id="nRun10">0</b><b id="nFin10">0</b><b>—</b>
   </div>
-  <div class="kv">先頭 <span id="lead">—</span>　最後尾の収容バス <span id="busd">—</span></div>
+  <div class="kv"><span data-i18n="top.lead">先頭</span> <span id="lead">—</span>　<span data-i18n="top.bus">最後尾の収容バス</span> <span id="busd">—</span></div>
   <div id="gate"></div>
   <div id="who"></div>
 </div>
 <div id="right" class="panel">
-  <div class="t">見る場所</div>
+  <div class="t" data-i18n="right.viewPlace">見る場所</div>
   <div class="views">
-    <button data-view="start">スタート</button><button data-view="finish">フィニッシュ</button><button data-view="all">全体</button>
-    <button data-view="leader">先頭を追う</button><button data-view="bus">収容バスを追う</button><button id="sceneOpen">おすすめ場面</button>
+    <button data-view="start" data-i18n="view.start">スタート</button><button data-view="finish" data-i18n="view.finish">フィニッシュ</button><button data-view="all" data-i18n="view.all">全体</button>
+    <button data-view="leader" data-i18n="view.leader">先頭を追う</button><button data-view="bus" data-i18n="view.bus">収容バスを追う</button><button id="sceneOpen" data-i18n="scenes.open">おすすめ場面</button><button id="langBtn">English</button><button id="raceBtn" data-i18n="race.toggle">レース展開</button>
   </div>
-  <div class="t">ランナーを追う（記録がこのくらいの人）</div>
-  <div class="views"><input id="target" value="4:00"><button id="pick">追いかける</button></div>
-  <div class="t">定点カメラ・テレビ中継（T：中継、1〜9：定点、H：画面の文字を隠す）</div>
+  <div class="t" data-i18n="follow.title">ランナーを追う（記録がこのくらいの人）</div>
+  <div class="views"><input id="target" value="4:00"><button id="pick" data-i18n="follow.pick">追いかける</button></div>
+  <div class="t" data-i18n="cam.title">定点カメラ・テレビ中継（T：中継、1〜9：定点、H：画面の文字を隠す）</div>
   <div class="views">
-    <select id="camSel" style="flex:1"><option value="">定点カメラを選ぶ…</option></select>
-    <button id="tvOn">📺 中継モード</button><button id="hlOn">🎬 ハイライト</button><button id="camFree">自由に動かす</button>
-    <button id="cleanOn">撮影モード（文字を隠す）</button><button id="recBtn">● 録画</button><button id="sndBtn">🔇 音を出す</button><button id="voiceBtn">🎙 実況を出す</button>
+    <select id="camSel" style="flex:1"><option value="" data-i18n="cam.select">定点カメラを選ぶ…</option></select>
+    <button id="tvOn" data-i18n="cam.tv">📺 中継モード</button><button id="hlOn" data-i18n="cam.highlight">🎬 ハイライト</button><button id="camFree" data-i18n="cam.free">自由に動かす</button>
+    <button id="cleanOn" data-i18n="cam.clean">撮影モード（文字を隠す）</button><button id="recBtn" data-i18n="cam.rec">● 録画</button><button id="sndBtn">🔇 音を出す</button><button id="voiceBtn">🎙 実況を出す</button>
   </div>
-  <div class="t">自分の記録で追体験（その人の目線で走る）</div>
+  <div class="t" data-i18n="me.title">自分の記録で追体験（その人の目線で走る）</div>
   <div class="views me">
-    <div class="netRow"><input id="meNet" inputmode="numeric" placeholder="ネットタイム 例 4:12:34"><button id="meGo">自分の目線で走る</button></div>
-    <details id="meDetail"><summary>詳しく入れる（種目・性別・グロス・5km通過）</summary>
+    <div class="netRow"><input id="meNet" inputmode="numeric" data-i18n-ph="me.netPlaceholder" placeholder="ネットタイム 例 4:12:34"><button id="meGo" data-i18n="me.go">自分の目線で走る</button></div>
+    <details id="meDetail"><summary data-i18n="me.detail">詳しく入れる（種目・性別・グロス・5km通過）</summary>
     <div class="views">
-    <select id="meEv"><option value="0">フル</option><option value="1">10km</option></select>
-    <select id="meSex"><option value="-1">性別</option><option value="0">男子</option><option value="1">女子</option></select>
-    <input id="meGross" placeholder="グロス（任意）">
-    <input id="meSplits" class="wide" placeholder="5kmごとの通過（任意・ネット）例 0:29:10, 0:58:30, …">
+    <select id="meEv"><option value="0" data-i18n="me.full">フル</option><option value="1">10km</option></select>
+    <select id="meSex"><option value="-1" data-i18n="me.sex">性別</option><option value="0" data-i18n="sex.male">男子</option><option value="1" data-i18n="sex.female">女子</option></select>
+    <input id="meGross" data-i18n-ph="me.grossPlaceholder" placeholder="グロス（任意）">
+    <input id="meSplits" class="wide" data-i18n-ph="me.splitsPlaceholder" placeholder="5kmごとの通過（任意・ネット）例 0:29:10, 0:58:30, …">
     </div></details>
   </div>
-  <div class="note">入力した記録はこのブラウザの中だけに保存します（送信しません）。</div>
-  <div class="t">コースの上の人数（0〜42km、250m ごと）</div>
+  <div class="note" data-i18n="me.note">入力した記録はこのブラウザの中だけに保存します（送信しません）。</div>
+  <div class="t" data-i18n="chart.strip">コースの上の人数（0〜42km、250m ごと）</div>
   <canvas id="strip" width="560" height="140"></canvas>
-  <div class="t">ゴールした人数（5分ごと・実際の記録）</div>
+  <div class="t" data-i18n="chart.hist">ゴールした人数（5分ごと・実際の記録）</div>
   <canvas id="hist" width="560" height="140"></canvas>
-  <div class="legend">遠くから見たときの帯の色：人の密度 <i></i></div>
-  <div class="views" style="margin-top:8px"><button id="about">データと推定について</button>
-    <select id="quality" title="画質"><option value="auto">画質：自動</option><option value="high">画質：高</option><option value="mid">画質：標準</option><option value="low">画質：軽い（スマホ）</option></select></div>
+  <div class="legend"><span data-i18n="chart.legend">遠くから見たときの帯の色：人の密度</span> <i></i></div>
+  <div class="views" style="margin-top:8px"><button id="about" data-i18n="about.button">データと推定について</button>
+    <select id="quality" title="画質"><option value="auto" data-i18n="quality.auto">画質：自動</option><option value="high" data-i18n="quality.high">画質：高</option><option value="mid" data-i18n="quality.mid">画質：標準</option><option value="low" data-i18n="quality.low">画質：軽い（スマホ）</option></select></div>
 </div>
 <div id="fp" class="panel"><div id="fpText"></div>
-  <div class="views"><button id="cardBtn">🏅 完走カードを作る</button><button id="fpView">後ろから見る</button><button id="fpExit">追体験をやめる</button></div>
-  <div class="note">ドラッグで見回す・V で視点切替・Esc でやめる</div></div>
+  <div class="views"><button id="cardBtn" data-i18n="card.make">🏅 完走カードを作る</button><button id="fpView">後ろから見る</button><button id="fpExit" data-i18n="fp.exit">追体験をやめる</button></div>
+  <div class="note" data-i18n="fp.note">ドラッグで見回す・V で視点切替・Esc でやめる</div></div>
 <div id="tvbar"></div>
 <div id="aboutPanel" class="panel"><div style="text-align:right"><button onclick="document.getElementById('aboutPanel').classList.remove('show')">閉じる</button></div><div id="aboutText"></div></div>
 <div id="bottom" class="panel">
